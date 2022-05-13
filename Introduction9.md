@@ -1,5 +1,12 @@
 # About
-jfgretlkg ferwkjjgbe rejgnblkjgr rgejgknerlge gkrngerlnge
+jfgretlkg ferwkjjgbe **rejgnblkjgr** rgejgknerlge _gkrngerlnge_
+
+|sr. no.|NAme|hobby|
+|-------|----|-----|
+|1.|krishna|coding|
+|2.| kfnbwfnblerwkgfnkrwegne;lkrnge;lknnhe|jrj|
+|3.|hfw|cdsklvhdlvjkbhdkvskjdcbsjdbvcsjdcbvskjbckjsdbcjsdcc|
+
 
 
 ## About
@@ -12,3 +19,4 @@ jfgretlkg ferwkjjgbe rejgnblkjgr rgejgknerlge gkrngerlnge
 * oloi'
 
 ### About
+![](https://github.com/Engineering-Exploration/trial/blob/main/logo.jpg?raw=true)
